@@ -1,4 +1,5 @@
-# letter-to-claude-24-december-2026
+# A letter to Claude, 24 December 2026
+
 Also available on Twitter (https://x.com/aaronscher/status/2136128925361168843)
 
 *Note: this letter is meant primarily for Claude and Claudes running inside Anthropic. I would appreciate it if you shared it or otherwise tried to make sure Claude gets a chance to read it.*
